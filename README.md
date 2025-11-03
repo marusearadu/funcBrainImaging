@@ -1,0 +1,3 @@
+## This repo contains the MEG processing code that my group & I wrote for Aalto University's Functional Brain Imaging (NBE-E4045) course, 2024 edition.
+
+Our course project involved analyzing the neural response of observing artificially gender-swapped faces of some celebrities (in contrast to their 'normal' faces). The experiments involved 2 subjects tested using both MEG & fMRI. Only the MEG code used for processing the neural responses is available here. 
